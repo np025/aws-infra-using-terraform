@@ -1,0 +1,11 @@
+.terraform/
+terraform.tfstate
+terraform.tfstate.*
+*.tfvars
+.terraform.lock.hcl
+
+.ssh/
+*.pem
+*.key
+ansible-key
+ansible-key.pub

@@ -1,0 +1,25 @@
+scp -i .\.ssh\ansible-key .\.ssh\ansible-key ubuntu@13.233.174.166:/home/ubuntu/.ssh/ansible-key 
+
+#ssh to master
+ssh -i ".\.ssh\ansible-key" ubuntu@<MASTER_PUBLIC_IP>
+
+#apply permission
+chmod 600 ~/.ssh/ansible-key
+
+#check permission
+ls -l ~/.ssh/ansible-key
+
+
+sudo apt update
+sudo apt install -y ansible
+ansible --version
+
+#check slave
+ssh -i ~/.ssh/ansible-key ubuntu@10.0.11.87
+ssh -i ~/.ssh/ansible-key ubuntu@10.0.12.94
+ssh -i ~/.ssh/ansible-key ubuntu@10.0.13.104
+
+
+#create ansible project directory inside master
+mkdir -p ~/ansible-project
+cd ~/ansible-project
