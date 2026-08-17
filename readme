@@ -1,4 +1,4 @@
-scp -i .\.ssh\ansible-key .\.ssh\ansible-key ubuntu@13.233.174.166:/home/ubuntu/.ssh/ansible-key 
+scp -i .\.ssh\ansible-key .\.ssh\ansible-key ubuntu@<MASTER_PUBLIC_IP>:/home/ubuntu/.ssh/ansible-key 
 
 #ssh to master
 ssh -i ".\.ssh\ansible-key" ubuntu@<MASTER_PUBLIC_IP>
