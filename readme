@@ -15,9 +15,9 @@ sudo apt install -y ansible
 ansible --version
 
 #check slave
-ssh -i ~/.ssh/ansible-key ubuntu@10.0.11.87
-ssh -i ~/.ssh/ansible-key ubuntu@10.0.12.94
-ssh -i ~/.ssh/ansible-key ubuntu@10.0.13.104
+ssh -i ~/.ssh/ansible-key ubuntu@<SLAVE_PRIVATE_IP>
+ssh -i ~/.ssh/ansible-key ubuntu@<SLAVE_PRIVATE_IP>
+ssh -i ~/.ssh/ansible-key ubuntu@<SLAVE_PRIVATE_IP>
 
 
 #create ansible project directory inside master
